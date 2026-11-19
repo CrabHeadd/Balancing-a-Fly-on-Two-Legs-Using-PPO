@@ -45,8 +45,8 @@
     <mesh name="c_abdomen4" file="c_abdomen4.stl" scale="1000 1000 1000"/>
     <mesh name="c_abdomen5" file="c_abdomen5.stl" scale="1000 1000 1000"/>
     <mesh name="c_abdomen6" file="c_abdomen6.stl" scale="1000 1000 1000"/>
-    <mesh name="l_eye" content_type="model/stl" file="l_eye.stl" scale="1000 1000 1000"/>
-    <mesh name="r_eye" file="l_eye.stl" scale="1000 -1000 1000"/>
+    <mesh name="l_eye" file="l_eye.stl" scale="1000 1000 1000"/>
+    <mesh name="r_eye" content_type="model/stl" file="l_eye.stl" scale="1000 -1000 1000"/>
     <mesh name="l_pedicel" file="l_pedicel.stl" scale="1000 1000 1000"/>
     <mesh name="l_funiculus" file="l_funiculus.stl" scale="1000 1000 1000"/>
     <mesh name="l_arista" file="l_arista.stl" scale="1000 1000 1000"/>
@@ -535,9 +535,15 @@
     <general name="rh_coxa-rh_trochanterfemur-pitch-position" joint="rh_coxa-rh_trochanterfemur-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="rh_trochanterfemur-rh_tibia-pitch-position" joint="rh_trochanterfemur-rh_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="rh_tibia-rh_tarsus1-pitch-position" joint="rh_tibia-rh_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="lf_tarsus5-adhesion" body="lf_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="lm_tarsus5-adhesion" body="lm_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="lh_tarsus5-adhesion" body="lh_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="rf_tarsus5-adhesion" body="rf_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="rm_tarsus5-adhesion" body="rm_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="rh_tarsus5-adhesion" body="rh_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
   </actuator>
 
   <keyframe>
-    <key name="neutral" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665"/>
+    <key name="neutral" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0 0 0 0 0 0"/>
   </keyframe>
 </mujoco>

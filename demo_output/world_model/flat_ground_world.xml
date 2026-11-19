@@ -52,8 +52,8 @@
     <mesh name="nmf/c_abdomen4" content_type="model/stl" file="c_abdomen4.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/c_abdomen5" content_type="model/stl" file="c_abdomen5.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/c_abdomen6" content_type="model/stl" file="c_abdomen6.stl" scale="1000 1000 1000"/>
-    <mesh name="nmf/l_eye" content_type="model/stl" file="l_eye.stl" scale="1000 1000 1000"/>
-    <mesh name="nmf/r_eye" file="l_eye.stl" scale="1000 -1000 1000"/>
+    <mesh name="nmf/l_eye" file="l_eye.stl" scale="1000 1000 1000"/>
+    <mesh name="nmf/r_eye" content_type="model/stl" file="l_eye.stl" scale="1000 -1000 1000"/>
     <mesh name="nmf/l_pedicel" file="l_pedicel.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/l_funiculus" file="l_funiculus.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/l_arista" file="l_arista.stl" scale="1000 1000 1000"/>
@@ -605,6 +605,12 @@
     <general name="nmf/rh_coxa-rh_trochanterfemur-pitch-position" joint="nmf/rh_coxa-rh_trochanterfemur-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rh_trochanterfemur-rh_tibia-pitch-position" joint="nmf/rh_trochanterfemur-rh_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rh_tibia-rh_tarsus1-pitch-position" joint="nmf/rh_tibia-rh_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lf_tarsus5-adhesion" body="nmf/lf_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="nmf/lm_tarsus5-adhesion" body="nmf/lm_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="nmf/lh_tarsus5-adhesion" body="nmf/lh_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="nmf/rf_tarsus5-adhesion" body="nmf/rf_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="nmf/rm_tarsus5-adhesion" body="nmf/rm_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
+    <general name="nmf/rh_tarsus5-adhesion" body="nmf/rh_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
   </actuator>
 
   <sensor>
@@ -617,6 +623,6 @@
   </sensor>
 
   <keyframe>
-    <key name="neutral" qpos="0.496 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665"/>
+    <key name="neutral" qpos="0.496 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 -0.0872665 -0.0872665 -0.0872665 -0.0872665 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0.349066 0.436332 0 0.349066 -2.35619 1.309 -0.174533 1.65806 0.174533 0 -0.349066 -2.35619 1.74533 -0.349066 2.44346 -0.349066 0.174533 -0.174533 -1.91986 1.74533 -0.0872665 0 0 0 0 0 0"/>
   </keyframe>
 </mujoco>
