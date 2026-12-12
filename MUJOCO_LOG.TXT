@@ -1,0 +1,2 @@
+WARNING Thu Dec  3 02:23:24 2026: Nan, Inf or huge value in CTRL at ACTUATOR 19. The simulation is unstable. Time = 0.0514.
+

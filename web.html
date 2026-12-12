@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Old Code</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1>Old Code</h1>
+<hr>
+<p>
+    #set the simulation to the default initial state
+#this ensures that the fly starts in its neutral pose and all actuators are initialized to their default positions
+sim.reset()
+initial_action = LocomotionAction(
+    joint_angles=np.zeros(42),
+    adhesion_onoff=np.ones(6, dtype=bool),
+)
+apply_locomotion_action(sim, fly.name, initial_action)
+sim.warmup()
+locs = np.ones(42,dtype=int)
+for i in trange(10000):
+    #apply the locomotion action for this step
+    locs = locs + np.random.uniform(-0.5, 0.5, size=42)
+    newAction = LocomotionAction(locs)
+    apply_locomotion_action(sim, fly.name, newAction)
+    #advance the simulation by one timestep
+    sim.step()
+    sim.render_as_needed()
+
+</p>
+<p>from tqdm import trange
+from flygym.compose import ActuatorType
+
+actuator_type = ActuatorType.POSITION
+
+# Simulation settings
+sim_timestep = 1e-4
+duration = 5.0
+n_steps = int(duration / sim_timestep)
+
+# Get the neutral joint angles
+neutral_angles = neutral_pose.get_pose_by_axis_order(
+    axis_order
+).joint_angles_lookup_rad
+
+# Get the actuated joints in their expected order
+actuated_order = fly.get_actuated_jointdofs_order(actuator_type)
+
+# Build a vector of neutral angles
+base_angles = np.array([
+    neutral_angles.get(dof.name, 0.0)
+    for dof in actuated_order
+])
+
+# Find the indices of the joints we want to animate
+joint_indices = {}
+
+for i, dof in enumerate(actuated_order):
+    joint_indices[dof.name] = i
+
+# Six legs, alternating between opposite phases
+legs = ["lf", "lm", "lh", "rf", "rm", "rh"]
+
+# Run simulation
+for step in trange(n_steps):
+
+    t = step * sim_timestep
+
+    # Start with all joints in their neutral positions
+    target_angles = base_angles.copy()
+
+    for leg_index, leg in enumerate(legs):
+
+        # Alternate the timing of each leg
+        phase = 2 * np.pi * 2.0 * t + (leg_index % 2) * np.pi
+
+        # Move the coxa joint
+        coxa = f"c_thorax-{leg}_coxa-pitch"
+
+        # Move the femur joint
+        femur = f"{leg}_coxa-{leg}_trochanterfemur-pitch"
+
+        if coxa in joint_indices:
+            target_angles[joint_indices[coxa]] += 0.35 * np.sin(phase)
+
+        if femur in joint_indices:
+            target_angles[joint_indices[femur]] += 0.5 * np.sin(phase + np.pi)
+
+    # Apply the generated joint positions
+    sim.set_actuator_inputs(fly_name, actuator_type, target_angles)
+
+    # Advance physics
+    sim.step()
+
+    # Render frames for the notebook
+    sim.render_as_needed()
+print("Simulation finished.")
+</p>
+<p>import torch
+import torch.nn as nn
+import torch.optim as optim
+from torch.distributions import Normal
+
+# Six legs, one action per leg.
+N_ACTIONS = 6
+
+# 126 joint angles + 126 joint velocities.
+N_OBSERVATIONS = 252
+
+# The six legs in actuator order.
+legs = ["lf", "lm", "lh", "rf", "rm", "rh"]
+
+# The actuators we'll initially use for movement.
+coxa_pitch_indices = [1, 8, 15, 22, 29, 36]
+femur_pitch_indices = [4, 11, 18, 25, 32, 39]
+tibia_pitch_indices = [5, 12, 19, 26, 33, 40]
+
+# Training settings.
+
+ACTION_INTERVAL = 100
+EPISODE_SECONDS = 2.0
+LEARNING_RATE = 0.0003
+GAMMA = 0.99
+
+print("Observations:", N_OBSERVATIONS)
+print("Actions:", N_ACTIONS)
+print("Physics steps per action:", ACTION_INTERVAL)
+print("Episode duration:", EPISODE_SECONDS, "seconds")
+</p>
+<p># Import the actuator type.
+from flygym.compose.fly.base_fly import ActuatorType
+
+# Get the ordering of all joints and actuated joints.
+joint_order = fly.get_jointdofs_order()
+actuated_order = fly.get_actuated_jointdofs_order(ActuatorType.POSITION)
+
+# Map the 42 actuators to their positions in the 126-joint array.
+actuated_indices = [
+    joint_order.index(joint)
+    for joint in actuated_order
+]
+
+# Find the thorax in the body position array.
+body_order = fly.get_bodysegs_order()
+thorax_index = next(
+    i for i, body in enumerate(body_order)
+    if body.name == "c_thorax"
+)
+
+# Identify the three joints we'll use for each leg.
+coxa_pitch_indices = [1, 8, 15, 22, 29, 36]
+femur_pitch_indices = [4, 11, 18, 25, 32, 39]
+tibia_pitch_indices = [5, 12, 19, 26, 33, 40]
+
+print("RL environment setup complete.")</p>
+<p>sim.reset()
+initial_action = LocomotionAction(
+    joint_angles=preprogrammed_steps.default_pose_by_dof_order(dof_order),
+    adhesion_onoff=np.ones(6, dtype=bool),
+)
+apply_locomotion_action(sim, fly.name, initial_action)
+sim.warmup()
+
+#Identify the index of the thorax body segment within the fly's body segment order
+thorax_idx = fly.get_bodysegs_order().index(BodySegment("c_thorax"))
+#A 3 by nsteps_sim array to store the thorax positions in 3D space for each simulation step
+thorax_positions = np.full((nsteps_sim, 3), np.nan, dtype=np.float32)
+
+for step_idx in trange(nsteps_sim):
+    locs = model.predict(np.expand_dims(sim.get_joint_angles(fly.name), axis=0))
+    locs = locs[0]
+    joint_angles, thorax_position = step(locs, sim)
+    thorax_positions[step_idx] = thorax_position
+    </p>
+<p>
+    model = tf.keras.Sequential([
+    tf.keras.Input(shape=(126,)),
+    tf.keras.layers.Dense(64, activation='relu'),
+    tf.keras.layers.Dense(64, activation='relu'),
+    tf.keras.layers.Dense(48, activation='linear')
+])
+model.compile(optimizer='adam', loss='mse')
+
+def step(locs,simulation):
+    locations = LocomotionAction(
+        joint_angles=locs[0:42],
+        adhesion_onoff=locs[42:48]
+    )
+    apply_locomotion_action(simulation, fly.name, locations)
+    simulation.step()
+    joint_angles = simulation.get_joint_angles(fly.name)
+    thorax_position = simulation.get_bodyseg_position(
+        simulation,
+        fly.name,
+        thorax_idx
+    )
+
+    return joint_angles, thorax_position
+</p>
+<p>
+    sim.reset()
+initial_action = LocomotionAction(
+    joint_angles=preprogrammed_steps.default_pose_by_dof_order(dof_order),
+    adhesion_onoff=np.ones(6, dtype=bool),
+)
+apply_locomotion_action(sim, fly.name, initial_action)
+sim.warmup()
+
+#Identify the index of the thorax body segment within the fly's body segment order
+thorax_idx = fly.get_bodysegs_order().index(BodySegment("c_thorax"))
+#A 3 by nsteps_sim array to store the thorax positions in 3D space for each simulation step
+thorax_positions = np.full((nsteps_sim, 3), np.nan, dtype=np.float32)
+
+for step_idx in trange(nsteps_sim):
+    locs = model.predict(np.expand_dims(sim.get_joint_angles(fly.name), axis=0))
+    locs = locs[0]
+    joint_angles, thorax_position = step(locs, sim)
+    thorax_positions[step_idx] = thorax_position
+    
+</p>
+</body>
+</html>
