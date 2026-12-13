@@ -216,7 +216,17 @@ for step_idx in trange(nsteps_sim):
     locs = locs[0]
     joint_angles, thorax_position = step(locs, sim)
     thorax_positions[step_idx] = thorax_position
-    
+    j
+</p>
+<p>#print(fly.get_bodysegs_order())
+#print(fly.get_actuated_jointdofs_order("position")[0].parent.is_thorax())
+#print(len(fly.get_actuated_jointdofs_order("position")))
+#print(fly.get_legs_order())</p>
+<p>handstand()
+for i in trange(1000):
+    sim.step()
+    sim.render_as_needed()
+sim.renderer.show_in_notebook()
 </p>
 </body>
 </html>

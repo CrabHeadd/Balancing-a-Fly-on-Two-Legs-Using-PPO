@@ -36,51 +36,51 @@
     <material name="trochanterfemur" texture="trochanterfemur" specular="0.2" shininess="0.2"/>
     <material name="tibia" texture="tibia" specular="0.2" shininess="0.2"/>
     <material name="tarsus" texture="tarsus" specular="0.2" shininess="0.2"/>
-    <mesh name="c_thorax" content_type="model/stl" file="c_thorax.stl" scale="1000 1000 1000"/>
-    <mesh name="c_head" content_type="model/stl" file="c_head.stl" scale="1000 1000 1000"/>
-    <mesh name="c_rostrum" content_type="model/stl" file="c_rostrum.stl" scale="1000 1000 1000"/>
-    <mesh name="c_haustellum" content_type="model/stl" file="c_haustellum.stl" scale="1000 1000 1000"/>
-    <mesh name="c_abdomen12" content_type="model/stl" file="c_abdomen12.stl" scale="1000 1000 1000"/>
-    <mesh name="c_abdomen3" content_type="model/stl" file="c_abdomen3.stl" scale="1000 1000 1000"/>
-    <mesh name="c_abdomen4" content_type="model/stl" file="c_abdomen4.stl" scale="1000 1000 1000"/>
-    <mesh name="c_abdomen5" content_type="model/stl" file="c_abdomen5.stl" scale="1000 1000 1000"/>
-    <mesh name="c_abdomen6" content_type="model/stl" file="c_abdomen6.stl" scale="1000 1000 1000"/>
-    <mesh name="l_eye" content_type="model/stl" file="l_eye.stl" scale="1000 1000 1000"/>
+    <mesh name="c_thorax" file="c_thorax.stl" scale="1000 1000 1000"/>
+    <mesh name="c_head" file="c_head.stl" scale="1000 1000 1000"/>
+    <mesh name="c_rostrum" file="c_rostrum.stl" scale="1000 1000 1000"/>
+    <mesh name="c_haustellum" file="c_haustellum.stl" scale="1000 1000 1000"/>
+    <mesh name="c_abdomen12" file="c_abdomen12.stl" scale="1000 1000 1000"/>
+    <mesh name="c_abdomen3" file="c_abdomen3.stl" scale="1000 1000 1000"/>
+    <mesh name="c_abdomen4" file="c_abdomen4.stl" scale="1000 1000 1000"/>
+    <mesh name="c_abdomen5" file="c_abdomen5.stl" scale="1000 1000 1000"/>
+    <mesh name="c_abdomen6" file="c_abdomen6.stl" scale="1000 1000 1000"/>
+    <mesh name="l_eye" file="l_eye.stl" scale="1000 1000 1000"/>
     <mesh name="r_eye" content_type="model/stl" file="l_eye.stl" scale="1000 -1000 1000"/>
-    <mesh name="l_pedicel" content_type="model/stl" file="l_pedicel.stl" scale="1000 1000 1000"/>
-    <mesh name="l_funiculus" content_type="model/stl" file="l_funiculus.stl" scale="1000 1000 1000"/>
-    <mesh name="l_arista" content_type="model/stl" file="l_arista.stl" scale="1000 1000 1000"/>
+    <mesh name="l_pedicel" file="l_pedicel.stl" scale="1000 1000 1000"/>
+    <mesh name="l_funiculus" file="l_funiculus.stl" scale="1000 1000 1000"/>
+    <mesh name="l_arista" file="l_arista.stl" scale="1000 1000 1000"/>
     <mesh name="r_pedicel" content_type="model/stl" file="l_pedicel.stl" scale="1000 -1000 1000"/>
     <mesh name="r_funiculus" content_type="model/stl" file="l_funiculus.stl" scale="1000 -1000 1000"/>
     <mesh name="r_arista" content_type="model/stl" file="l_arista.stl" scale="1000 -1000 1000"/>
-    <mesh name="l_wing" content_type="model/stl" file="l_wing.stl" scale="1000 1000 1000"/>
+    <mesh name="l_wing" file="l_wing.stl" scale="1000 1000 1000"/>
     <mesh name="r_wing" content_type="model/stl" file="l_wing.stl" scale="1000 -1000 1000"/>
-    <mesh name="l_haltere" content_type="model/stl" file="l_haltere.stl" scale="1000 1000 1000"/>
+    <mesh name="l_haltere" file="l_haltere.stl" scale="1000 1000 1000"/>
     <mesh name="r_haltere" content_type="model/stl" file="l_haltere.stl" scale="1000 -1000 1000"/>
-    <mesh name="lf_coxa" content_type="model/stl" file="lf_coxa.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_trochanterfemur" content_type="model/stl" file="lf_trochanterfemur.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tibia" content_type="model/stl" file="lf_tibia.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tarsus1" content_type="model/stl" file="lf_tarsus1.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tarsus2" content_type="model/stl" file="lf_tarsus2.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tarsus3" content_type="model/stl" file="lf_tarsus3.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tarsus4" content_type="model/stl" file="lf_tarsus4.stl" scale="1000 1000 1000"/>
-    <mesh name="lf_tarsus5" content_type="model/stl" file="lf_tarsus5.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_coxa" content_type="model/stl" file="lm_coxa.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_trochanterfemur" content_type="model/stl" file="lm_trochanterfemur.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tibia" content_type="model/stl" file="lm_tibia.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tarsus1" content_type="model/stl" file="lm_tarsus1.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tarsus2" content_type="model/stl" file="lm_tarsus2.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tarsus3" content_type="model/stl" file="lm_tarsus3.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tarsus4" content_type="model/stl" file="lm_tarsus4.stl" scale="1000 1000 1000"/>
-    <mesh name="lm_tarsus5" content_type="model/stl" file="lm_tarsus5.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_coxa" content_type="model/stl" file="lh_coxa.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_trochanterfemur" content_type="model/stl" file="lh_trochanterfemur.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tibia" content_type="model/stl" file="lh_tibia.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tarsus1" content_type="model/stl" file="lh_tarsus1.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tarsus2" content_type="model/stl" file="lh_tarsus2.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tarsus3" content_type="model/stl" file="lh_tarsus3.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tarsus4" content_type="model/stl" file="lh_tarsus4.stl" scale="1000 1000 1000"/>
-    <mesh name="lh_tarsus5" content_type="model/stl" file="lh_tarsus5.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_coxa" file="lf_coxa.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_trochanterfemur" file="lf_trochanterfemur.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tibia" file="lf_tibia.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tarsus1" file="lf_tarsus1.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tarsus2" file="lf_tarsus2.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tarsus3" file="lf_tarsus3.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tarsus4" file="lf_tarsus4.stl" scale="1000 1000 1000"/>
+    <mesh name="lf_tarsus5" file="lf_tarsus5.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_coxa" file="lm_coxa.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_trochanterfemur" file="lm_trochanterfemur.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tibia" file="lm_tibia.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tarsus1" file="lm_tarsus1.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tarsus2" file="lm_tarsus2.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tarsus3" file="lm_tarsus3.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tarsus4" file="lm_tarsus4.stl" scale="1000 1000 1000"/>
+    <mesh name="lm_tarsus5" file="lm_tarsus5.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_coxa" file="lh_coxa.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_trochanterfemur" file="lh_trochanterfemur.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tibia" file="lh_tibia.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tarsus1" file="lh_tarsus1.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tarsus2" file="lh_tarsus2.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tarsus3" file="lh_tarsus3.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tarsus4" file="lh_tarsus4.stl" scale="1000 1000 1000"/>
+    <mesh name="lh_tarsus5" file="lh_tarsus5.stl" scale="1000 1000 1000"/>
     <mesh name="rf_coxa" content_type="model/stl" file="lf_coxa.stl" scale="1000 -1000 1000"/>
     <mesh name="rf_trochanterfemur" content_type="model/stl" file="lf_trochanterfemur.stl" scale="1000 -1000 1000"/>
     <mesh name="rf_tibia" content_type="model/stl" file="lf_tibia.stl" scale="1000 -1000 1000"/>

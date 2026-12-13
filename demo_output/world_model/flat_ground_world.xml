@@ -52,8 +52,8 @@
     <mesh name="nmf/c_abdomen4" content_type="model/stl" file="c_abdomen4.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/c_abdomen5" content_type="model/stl" file="c_abdomen5.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/c_abdomen6" content_type="model/stl" file="c_abdomen6.stl" scale="1000 1000 1000"/>
-    <mesh name="nmf/l_eye" content_type="model/stl" file="l_eye.stl" scale="1000 1000 1000"/>
-    <mesh name="nmf/r_eye" file="l_eye.stl" scale="1000 -1000 1000"/>
+    <mesh name="nmf/l_eye" file="l_eye.stl" scale="1000 1000 1000"/>
+    <mesh name="nmf/r_eye" content_type="model/stl" file="l_eye.stl" scale="1000 -1000 1000"/>
     <mesh name="nmf/l_pedicel" file="l_pedicel.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/l_funiculus" file="l_funiculus.stl" scale="1000 1000 1000"/>
     <mesh name="nmf/l_arista" file="l_arista.stl" scale="1000 1000 1000"/>
