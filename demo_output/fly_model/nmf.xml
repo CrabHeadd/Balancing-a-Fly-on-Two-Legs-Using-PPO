@@ -45,14 +45,14 @@
     <mesh name="c_abdomen4" file="c_abdomen4.stl" scale="1000 1000 1000"/>
     <mesh name="c_abdomen5" file="c_abdomen5.stl" scale="1000 1000 1000"/>
     <mesh name="c_abdomen6" file="c_abdomen6.stl" scale="1000 1000 1000"/>
-    <mesh name="l_eye" file="l_eye.stl" scale="1000 1000 1000"/>
-    <mesh name="r_eye" content_type="model/stl" file="l_eye.stl" scale="1000 -1000 1000"/>
+    <mesh name="l_eye" content_type="model/stl" file="l_eye.stl" scale="1000 1000 1000"/>
+    <mesh name="r_eye" file="l_eye.stl" scale="1000 -1000 1000"/>
     <mesh name="l_pedicel" file="l_pedicel.stl" scale="1000 1000 1000"/>
     <mesh name="l_funiculus" file="l_funiculus.stl" scale="1000 1000 1000"/>
-    <mesh name="l_arista" file="l_arista.stl" scale="1000 1000 1000"/>
+    <mesh name="l_arista" content_type="model/stl" file="l_arista.stl" scale="1000 1000 1000"/>
     <mesh name="r_pedicel" content_type="model/stl" file="l_pedicel.stl" scale="1000 -1000 1000"/>
     <mesh name="r_funiculus" content_type="model/stl" file="l_funiculus.stl" scale="1000 -1000 1000"/>
-    <mesh name="r_arista" content_type="model/stl" file="l_arista.stl" scale="1000 -1000 1000"/>
+    <mesh name="r_arista" file="l_arista.stl" scale="1000 -1000 1000"/>
     <mesh name="l_wing" file="l_wing.stl" scale="1000 1000 1000"/>
     <mesh name="r_wing" content_type="model/stl" file="l_wing.stl" scale="1000 -1000 1000"/>
     <mesh name="l_haltere" file="l_haltere.stl" scale="1000 1000 1000"/>
