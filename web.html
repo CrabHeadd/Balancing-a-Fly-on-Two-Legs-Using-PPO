@@ -264,5 +264,17 @@ gain = 50
 actuators = fly.add_actuators(
     actuated_jointdofs, actuator_type="position", neutral_input=neutral_pose, kp=gain
 )</pre>
+<pre>"""
+for jd in actuated_jointdofs:
+    key = f"{jd.parent.name}-{jd.child.name}-{jd.axis.value}"
+    value = 0.0
+    if jd.axis.name == "PITCH" and jd.child.name in ("lf_coxa", "rf_coxa"):
+        value = -1.5
+    elif jd.axis.name == "PITCH" and jd.parent.is_thorax():
+        value = 1.5
+    angles[key] = value
+    """
+
+#handstand_pose = KinematicPose(joint_angles_rad_dict=angles, axis_order=AXIS_ORDER, mirror_left2right=False)</pre>
 </body>
 </html>
