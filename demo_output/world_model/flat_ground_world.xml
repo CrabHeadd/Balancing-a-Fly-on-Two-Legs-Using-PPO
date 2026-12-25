@@ -570,6 +570,10 @@
     <general name="nmf/lf_coxa-lf_trochanterfemur-roll-position" joint="nmf/lf_coxa-lf_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lf_trochanterfemur-lf_tibia-pitch-position" joint="nmf/lf_trochanterfemur-lf_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lf_tibia-lf_tarsus1-pitch-position" joint="nmf/lf_tibia-lf_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lf_tarsus1-lf_tarsus2-pitch-position" joint="nmf/lf_tarsus1-lf_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lf_tarsus2-lf_tarsus3-pitch-position" joint="nmf/lf_tarsus2-lf_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lf_tarsus3-lf_tarsus4-pitch-position" joint="nmf/lf_tarsus3-lf_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lf_tarsus4-lf_tarsus5-pitch-position" joint="nmf/lf_tarsus4-lf_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lm_coxa-yaw-position" joint="nmf/c_thorax-lm_coxa-yaw" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lm_coxa-pitch-position" joint="nmf/c_thorax-lm_coxa-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lm_coxa-roll-position" joint="nmf/c_thorax-lm_coxa-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
@@ -577,6 +581,10 @@
     <general name="nmf/lm_coxa-lm_trochanterfemur-roll-position" joint="nmf/lm_coxa-lm_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lm_trochanterfemur-lm_tibia-pitch-position" joint="nmf/lm_trochanterfemur-lm_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lm_tibia-lm_tarsus1-pitch-position" joint="nmf/lm_tibia-lm_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lm_tarsus1-lm_tarsus2-pitch-position" joint="nmf/lm_tarsus1-lm_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lm_tarsus2-lm_tarsus3-pitch-position" joint="nmf/lm_tarsus2-lm_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lm_tarsus3-lm_tarsus4-pitch-position" joint="nmf/lm_tarsus3-lm_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lm_tarsus4-lm_tarsus5-pitch-position" joint="nmf/lm_tarsus4-lm_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lh_coxa-yaw-position" joint="nmf/c_thorax-lh_coxa-yaw" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lh_coxa-pitch-position" joint="nmf/c_thorax-lh_coxa-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-lh_coxa-roll-position" joint="nmf/c_thorax-lh_coxa-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
@@ -584,6 +592,10 @@
     <general name="nmf/lh_coxa-lh_trochanterfemur-roll-position" joint="nmf/lh_coxa-lh_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lh_trochanterfemur-lh_tibia-pitch-position" joint="nmf/lh_trochanterfemur-lh_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lh_tibia-lh_tarsus1-pitch-position" joint="nmf/lh_tibia-lh_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lh_tarsus1-lh_tarsus2-pitch-position" joint="nmf/lh_tarsus1-lh_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lh_tarsus2-lh_tarsus3-pitch-position" joint="nmf/lh_tarsus2-lh_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lh_tarsus3-lh_tarsus4-pitch-position" joint="nmf/lh_tarsus3-lh_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/lh_tarsus4-lh_tarsus5-pitch-position" joint="nmf/lh_tarsus4-lh_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rf_coxa-yaw-position" joint="nmf/c_thorax-rf_coxa-yaw" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rf_coxa-pitch-position" joint="nmf/c_thorax-rf_coxa-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rf_coxa-roll-position" joint="nmf/c_thorax-rf_coxa-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
@@ -591,6 +603,10 @@
     <general name="nmf/rf_coxa-rf_trochanterfemur-roll-position" joint="nmf/rf_coxa-rf_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rf_trochanterfemur-rf_tibia-pitch-position" joint="nmf/rf_trochanterfemur-rf_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rf_tibia-rf_tarsus1-pitch-position" joint="nmf/rf_tibia-rf_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rf_tarsus1-rf_tarsus2-pitch-position" joint="nmf/rf_tarsus1-rf_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rf_tarsus2-rf_tarsus3-pitch-position" joint="nmf/rf_tarsus2-rf_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rf_tarsus3-rf_tarsus4-pitch-position" joint="nmf/rf_tarsus3-rf_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rf_tarsus4-rf_tarsus5-pitch-position" joint="nmf/rf_tarsus4-rf_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rm_coxa-yaw-position" joint="nmf/c_thorax-rm_coxa-yaw" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rm_coxa-pitch-position" joint="nmf/c_thorax-rm_coxa-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rm_coxa-roll-position" joint="nmf/c_thorax-rm_coxa-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
@@ -598,6 +614,10 @@
     <general name="nmf/rm_coxa-rm_trochanterfemur-roll-position" joint="nmf/rm_coxa-rm_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rm_trochanterfemur-rm_tibia-pitch-position" joint="nmf/rm_trochanterfemur-rm_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rm_tibia-rm_tarsus1-pitch-position" joint="nmf/rm_tibia-rm_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rm_tarsus1-rm_tarsus2-pitch-position" joint="nmf/rm_tarsus1-rm_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rm_tarsus2-rm_tarsus3-pitch-position" joint="nmf/rm_tarsus2-rm_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rm_tarsus3-rm_tarsus4-pitch-position" joint="nmf/rm_tarsus3-rm_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rm_tarsus4-rm_tarsus5-pitch-position" joint="nmf/rm_tarsus4-rm_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rh_coxa-yaw-position" joint="nmf/c_thorax-rh_coxa-yaw" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rh_coxa-pitch-position" joint="nmf/c_thorax-rh_coxa-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/c_thorax-rh_coxa-roll-position" joint="nmf/c_thorax-rh_coxa-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
@@ -605,6 +625,10 @@
     <general name="nmf/rh_coxa-rh_trochanterfemur-roll-position" joint="nmf/rh_coxa-rh_trochanterfemur-roll" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rh_trochanterfemur-rh_tibia-pitch-position" joint="nmf/rh_trochanterfemur-rh_tibia-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/rh_tibia-rh_tarsus1-pitch-position" joint="nmf/rh_tibia-rh_tarsus1-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rh_tarsus1-rh_tarsus2-pitch-position" joint="nmf/rh_tarsus1-rh_tarsus2-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rh_tarsus2-rh_tarsus3-pitch-position" joint="nmf/rh_tarsus2-rh_tarsus3-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rh_tarsus3-rh_tarsus4-pitch-position" joint="nmf/rh_tarsus3-rh_tarsus4-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
+    <general name="nmf/rh_tarsus4-rh_tarsus5-pitch-position" joint="nmf/rh_tarsus4-rh_tarsus5-pitch" forcelimited="true" forcerange="-30 30" biastype="affine" gainprm="50" biasprm="0 -50"/>
     <general name="nmf/lf_tarsus5-adhesion" body="nmf/lf_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
     <general name="nmf/lm_tarsus5-adhesion" body="nmf/lm_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
     <general name="nmf/lh_tarsus5-adhesion" body="nmf/lh_tarsus5" ctrlrange="0 1" ctrllimited="true"/>
@@ -623,6 +647,6 @@
   </sensor>
 
   <keyframe>
-    <key name="neutral" qpos="1.35076 0 2.16613 0.748956 0 0.66262 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0 -1 0.9 -0.5 0.5 0.5 0 0 1.5 0 0 0 0 0 0 1.5 0 0 0 0 0 0 -1 0.9 -0.5 0.5 0.5 0 0 1.5 0 0 0 0 0 0 1.5 0 0 0 0 0 0 0 0 0 0 0"/>
+    <key name="neutral" qpos="1.35076 0 2.16613 0.748956 0 0.66262 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665" ctrl="0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 -1 0.9 -0.5 0.5 0.5 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 1.5 0 0 0 0 0 -0.0872665 -0.0872665 -0.0872665 -0.0872665 0 0 0 0 0 0"/>
   </keyframe>
 </mujoco>
