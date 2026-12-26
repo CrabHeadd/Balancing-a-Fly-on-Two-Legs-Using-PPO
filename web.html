@@ -276,5 +276,68 @@ for jd in actuated_jointdofs:
     """
 
 #handstand_pose = KinematicPose(joint_angles_rad_dict=angles, axis_order=AXIS_ORDER, mirror_left2right=False)</pre>
+<pre>"""
+startPose = [0.0, -1.0, 0.9, -0.5, 0.5, 0.5, 0.0, 0.0, 1.5, 0.0, 0.0, 0.0, 0.0, 
+             0.0, 0.0, 1.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.9, -0.5, 0.5, 
+             0.5, 0.0, 0.0, 1.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.5, 0.0, 0.0, 0.0, 
+             0.0, 0.0]
+
+offset = [-0.32624093, -0.66553384, -0.5068935,  -0.3697911,  -0.14950544, -0.15302816,
+ -0.80428684,  0.04609901,  0.07642642, -0.67104274, -0.17920132,  0.33439213,
+  0.321755,   -0.5623187,   0.74346054, -0.58694667,  0.14440282, -0.81843084,
+ -0.43786168,  1.0,         -0.95436805,  0.12581943, -0.8944088,  -0.48450804,
+  0.13313726, -0.62120056,  0.33505607,  0.20230146,  0.8909558,  -0.1874224,
+  0.02479832,  0.45714208, -0.31930095,  0.3911536,   0.3441851,  -0.8964218,
+ -0.32148102,  0.03790936, -0.2507494,  -0.38366795,  0.3026733,  -0.30394867]
+
+for i, val in enumerate(offset):
+    startPose[i] += val
+
+count = 0
+for jd in actuated_jointdofs:
+    key = f"{jd.parent.name}-{jd.child.name}-{jd.axis.value}"
+    value = startPose[count]
+    angles[key] = value
+    count += 1
+count = 0
+"""</pre>
+<pre>model = tf.keras.models.load_model("fly_policy_600mbest.keras")
+log_std = tf.Variable(np.load("fly_log_std_600mbest.npy"))
+
+def run_policy(use_policy=True, render=False, noise=False):
+    sim.reset(); sim.step()
+    base = np.array(pose, dtype=np.float32)
+    Wn = [w.numpy() for w in model.weights]
+    obs = get_obs(); prev_obs = obs
+    state = np.concatenate([obs, (obs - prev_obs) * 100])
+    biggest = 0.0
+    for t in range(STEPS_PER_EPISODE):
+        action = np.zeros_like(base)
+        if use_policy:
+            h = np.maximum(state @ Wn[0] + Wn[1], 0)
+            h = np.maximum(h @ Wn[2] + Wn[3], 0)
+            out = h @ Wn[4] + Wn[5]
+            if noise:
+                out = out + np.random.normal(0, np.exp(log_std.numpy()))
+            action[fLegs] = out
+            biggest = max(biggest, float(np.abs(out).max()))
+        step(base + action)
+        if render:
+            sim.render_as_needed()
+        prev_obs = obs; obs = get_obs()
+        state = np.concatenate([obs, (obs - prev_obs) * 100])
+        if sim.get_bodysegment_contact_forces(fly.name, body, ground_only=True).any():
+            break
+    if render:
+        sim.renderer.show_in_notebook()
+    return (t + 1) * PHYSICS_STEPS * 1e-4, biggest
+
+print("noise std:", np.exp(log_std.numpy()).round(3))
+print("passive:", run_policy(use_policy=False)[0])
+print("policy (time, biggest command rad):", run_policy(render=True))
+
+def save():
+    model.save(f"fly_policy_600mBest.keras")
+    np.save(f"fly_log_std_600mBest.npy", log_std.numpy())</pre>
 </body>
 </html>
