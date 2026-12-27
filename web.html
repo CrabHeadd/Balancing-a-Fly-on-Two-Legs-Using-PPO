@@ -339,5 +339,8 @@ print("policy (time, biggest command rad):", run_policy(render=True))
 def save():
     model.save(f"fly_policy_600mBest.keras")
     np.save(f"fly_log_std_600mBest.npy", log_std.numpy())</pre>
+<pre>#fLegs = [i for i, j in enumerate(fly.get_actuated_jointdofs_order("position"))
+#         if j.child.name.startswith(("lf_", "rf_"))]
+#fLegs = list(range(len(actuators)))</pre>
 </body>
 </html>
